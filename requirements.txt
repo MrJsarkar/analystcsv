@@ -1,2 +1,20 @@
-streamlit
-pandas
+# Core dependencies
+streamlit>=1.40.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Streamlit transitive dependencies (included for reproducibility)
+altair>=5.0.0
+pyarrow>=15.0.0
+pillow>=10.0.0
+protobuf>=4.25.0
+
+# CLI / utilities
+click>=8.0.0
+rich>=13.0.0
+
+# Server / runtime
+tornado>=6.3.0
+blinker>=1.6.0
+cachetools>=5.3.0
+toml>=0.10.2

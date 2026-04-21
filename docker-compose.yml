@@ -1,0 +1,40 @@
+version: "3.8"
+
+# ── Dev / local compose (no SSL) ─────────────────────────────────────────────
+# Usage:
+#   docker-compose up --build          # first run
+#   docker-compose up -d               # detached
+#   docker-compose down                # stop
+#
+# App is served at http://localhost:8501
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+  csv-analyzer:
+    build: .
+    image: csv-analyzer:dev
+    container_name: csv-analyzer-dev
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    volumes:
+      # Mount source for hot-reload during development
+      - ./app.py:/app/app.py:ro
+      - ./sort_csv.py:/app/sort_csv.py:ro
+      - ./sample_data.csv:/app/sample_data.csv:ro
+      # Persistent upload / output dirs
+      - ./uploads:/app/uploads
+      - ./output:/app/output
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+      - STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
+      - STREAMLIT_SERVER_ENABLE_CORS=true
+      - STREAMLIT_SERVER_ENABLE_XSRF_PROTECTION=false
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

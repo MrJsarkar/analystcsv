@@ -1,15 +1,21 @@
-Invoice_ID,Customer,Amount,Date,Status
-012345,Eco Mart Ltd,120.50,2024-01-15,Paid
-XINV-9821,FastCourier Co,45.00,2024-01-16,Paid
-CINV-4432,Central Warehouse,890.25,2024-01-17,Pending
-LINV-7721,London Branch,330.00,2024-01-18,Paid
-055432,Eco Green Shop,67.20,2024-01-19,Paid
-XINV-1102,Swift Logistics,150.75,2024-01-20,Paid
-CINV-9900,Central Depot,2100.00,2024-01-21,Pending
-LINV-3321,West London Hub,445.50,2024-01-22,Paid
-099111,Eco Supplies,12.00,2024-01-23,Paid
-UNKNOWN-123,Random Customer,99.99,2024-01-24,Paid
-XINV-5567,Courier Express,78.00,2024-01-25,Paid
-CINV-2211,Central Office,560.00,2024-01-26,Paid
-LINV-9988,London East,120.00,2024-01-27,Pending
-077654,Eco World,34.50,2024-01-28,Paid
+Callsign,First Name,Surname,Type,Vehicle,Vehicle Type,Depot,Shift,Charging Group,Status
+1905,JAMIE,ELMS,0,TDL123,LWB,Central Depot [CD2],10 am day shift,2018/2019 London,Current
+B03 - SE16,Eduardo,Henrique,XINV,L021 MFK,MOTORBIKE,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+B05 - N11,Damian,Borowiec (VAT REG),CINV,LM22FXR,MOTORBIKE,Central Depot [CD2],9am day shift,2024 London New Driver,Current
+B09 - N1,Tyrone,Headley,LINV,LB23RVM,MOTORBIKE,Central Depot [CD2],8am day shift,2018/2019 London,Current
+B11 - KT19,Edmar Alexandre,Pasqueto,LINV,KU69 SZP,MOTORBIKE,Central Depot [CD2],9am day shift,2024 London New Driver,Current
+B123,GUSTAVO,PUCCI,CINV,PN74 ZPU,MOTORBIKE,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+B33 - DA11,JACEK,KRZYSZTOF,XINV,KU70 VYL,MOTORBIKE,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+B45 - N11,Sebastian,Stanczyk,0,RK14 ZDR,MOTORBIKE,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+BN99 - BN3,David,Drake,0,FV23OJM,PARCEL CAR,Central Depot [CD2],10 am day shift,Regional Same Day,Current
+BNL02,Steve,Constable,XINV,CE65 FKG,LWB,Central Depot [CD2],10 am day shift,Regional Same Day,Current
+CX01,NAT,(XTRA MILE),CINV,XM01 XMC,Van,Central Depot [CD2],10 am day shift,Regional Same Day,Current
+EC10 - NW1,Victor,Peralta,LINV,URBAN ARROW,CARGO,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+EC20 - W12,Fernando,Carlos Bischof,LINV,GA7 FLLF,CARGO,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+EL01 - N7,ALID,CHOWDHURY,CINV,HK23 KCN,LWB,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+EP31,Ashenafai,Demissie,XINV,LC72YVP,PARCEL CAR,Central Depot [CD2],10 am day shift,2018/2019 London,Current
+ET100 - SW19,Nielsen,Gamboa,0,DN75 PNZ,TRANSIT,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+J101,NATHANAEL,McCARTHY,0,YL23 BYU,JUMBO,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+J22 - SE9,HARRY,COOPER,XINV,KP68 GHG,JUMBO,Central Depot [CD2],10 am day shift,2018/2019 London,Current
+J24 - SE24,Christopher,McDonald,CINV,CE66 WVH,JUMBO,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
+J26 - RM16,MARIUS,NICOLAE BONTEA,LINV,EF19XTJ,JUMBO,Central Depot [CD2],10 am day shift,2024 London New Driver,Current
