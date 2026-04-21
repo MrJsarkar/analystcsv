@@ -1,0 +1,15 @@
+Invoice_ID,Customer,Amount,Date,Status
+012345,Eco Mart Ltd,120.50,2024-01-15,Paid
+XINV-9821,FastCourier Co,45.00,2024-01-16,Paid
+CINV-4432,Central Warehouse,890.25,2024-01-17,Pending
+LINV-7721,London Branch,330.00,2024-01-18,Paid
+055432,Eco Green Shop,67.20,2024-01-19,Paid
+XINV-1102,Swift Logistics,150.75,2024-01-20,Paid
+CINV-9900,Central Depot,2100.00,2024-01-21,Pending
+LINV-3321,West London Hub,445.50,2024-01-22,Paid
+099111,Eco Supplies,12.00,2024-01-23,Paid
+UNKNOWN-123,Random Customer,99.99,2024-01-24,Paid
+XINV-5567,Courier Express,78.00,2024-01-25,Paid
+CINV-2211,Central Office,560.00,2024-01-26,Paid
+LINV-9988,London East,120.00,2024-01-27,Pending
+077654,Eco World,34.50,2024-01-28,Paid
